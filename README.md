@@ -2,7 +2,7 @@ Hydra-planner
 A soft planner for your life.
 
 The deployed model link is here, check it out:
-https://hydraplanner.netlify.app/
+https://hydraplanner.netlify.app
 
 Hydra-planner (short title: Hydra) is a calm, offline-first personal life-planner web application built with React, Vite, and Tailwind CSS. It organizes your day, health, home, finances, and notes into four uncluttered spaces—paired with a confirmation-first natural-language assistant, 6 curated color themes, and worldwide localization across ~249 countries and territories.
 
